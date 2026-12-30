@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FountainQr" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/deep_space</item>
+    </style>
+    <color name="deep_space">#07090E</color>
+</resources>
