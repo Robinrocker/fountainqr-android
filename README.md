@@ -8,12 +8,18 @@
 >
 > 气隙动态二维码喷泉码（LT Code）传文件终端：漏扫/遮挡高达 75% 帧仍可自动信念传播无损还原
 
+## Screenshot / 真机实拍
+
+<p align="center">
+  <img src="docs/screenshot.png" alt="FountainQR Screenshot" width="320" />
+</p>
+
 ## Highlights / 核心特性
 
 - **Luby Transform Fountain Codes**: Infinite XOR droplet stream (FQ1:) with Belief Propagation peeling decoder & CRC-32 verification (recovers even under 50–75% frame drop).
 - **Rust QR Matrix Renderer + Offline CameraX/ZXing**: 100% offline animated QR playback (2–12 FPS) and real-time camera decoding with BitTorrent-style block matrix.
 - **Drop-Rate Simulation Lab**: Stress-test 0–60% random frame drops directly on-device.
-- **Ultra-light R8 Release**: Only **3.43 MB** (rm64-v8a).
+- **Ultra-light R8 Release**: Only **3.43 MB** (`arm64-v8a`).
 
 ## Download / 下载安装
 
@@ -28,7 +34,7 @@ Download the signed, R8-minified `arm64-v8a` APK directly from **[Releases](http
 
 ## Build from Source / 从源码构建
 
-`ash
+```bash
 # 1. Test Rust core
 cd rust-core && cargo test
 
@@ -39,7 +45,7 @@ cargo ndk -t arm64-v8a -o ../android-app/app/src/main/jniLibs build --release
 # 3. Build Android APK
 cd ../android-app
 ./gradlew :app:testDebugUnitTest :app:assembleRelease
-`
+```
 
 ## License
 
